@@ -1,0 +1,6 @@
+{
+  "parent": "permafrost:block/hearth_bucket",
+  "textures": {
+    "content": "minecraft:block/magma"
+  }
+}

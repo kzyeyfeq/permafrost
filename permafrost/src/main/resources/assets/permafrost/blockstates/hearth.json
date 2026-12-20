@@ -1,0 +1,68 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "lit": "false"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_unlit"
+      }
+    },
+    {
+      "when": {
+        "lit": "true"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_lit"
+      }
+    },
+    {
+      "when": {
+        "level": "1|2"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_ring"
+      }
+    },
+    {
+      "when": {
+        "level": "2"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_bands"
+      }
+    },
+    {
+      "when": {
+        "bucket": "empty"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_bucket_empty"
+      }
+    },
+    {
+      "when": {
+        "bucket": "ice"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_bucket_ice"
+      }
+    },
+    {
+      "when": {
+        "bucket": "water"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_bucket_water"
+      }
+    },
+    {
+      "when": {
+        "bucket": "hot"
+      },
+      "apply": {
+        "model": "permafrost:block/hearth_bucket_hot"
+      }
+    }
+  ]
+}

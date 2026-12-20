@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[mods]]
+modId="permafrost"
+version="0.1.0"
+displayName="Permafrost (Вечная мерзлота)"
+description='''
+Выживание в мире, который промёрз насквозь: шкала тепла, очаг, лёд и вылазки.
+Survival in a frozen world: warmth gauge, hearth, ice and expeditions.
+'''
+
+[[dependencies.permafrost]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.permafrost]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20)"
+    ordering="NONE"
+    side="BOTH"
