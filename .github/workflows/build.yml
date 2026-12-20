@@ -13,10 +13,16 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.1.1
       - name: Build
-        run: chmod +x gradlew && ./gradlew build --no-daemon
+        run: |
+          DIR=$(dirname "$(find . -name build.gradle -not -path './.git/*' | head -n 1)")
+          cd "$DIR"
+          gradle build --no-daemon
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
           name: permafrost-jar
-          path: build/libs/permafrost-1.19.2-*.jar
+          path: "**/build/libs/permafrost-1.19.2-*.jar"
